@@ -45,6 +45,8 @@ export const TRANSLATIONS = {
       services: "الخدمات",
       how: "آلية العمل",
       work: "أعمالنا",
+      trends: "مستكشف الاتجاهات",
+      outbreak: "متتبع الأوبئة",
       faq: "الأسئلة الشائعة",
       contact: "تواصل معنا"
     },
@@ -141,34 +143,11 @@ export const TRANSLATIONS = {
     },
     work: {
       kicker: "أعمالنا",
-      title: "نماذج حيّة ومشاريع مختارة",
-      subtitle: "استكشف عروضاً تفاعلية مباشرة تعتمد على بيانات عامة مفتوحة، ثم اطّلع على نماذج من أعمالنا الخاصة.",
-      demosHeading: "أ) عروض تفاعلية من مصادر بيانات طبية عامة (للتوضيح فقط)",
+      title: "نماذج حيّة وتطبيقات تفاعلية",
+      subtitle: "استكشف عروضاً تفاعلية مباشرة تعتمد على بيانات عامة مفتوحة.",
+      demosHeading: "عروض تفاعلية من مصادر بيانات طبية عامة (للتوضيح فقط)",
       demosSubheading:
-        "تُسحب هذه الرسوم مباشرة في متصفحك من واجهات برمجة تطبيقات مفتوحة ولا تمثل مشاريع عملاء أو بيانات مرضى.",
-      portfolioHeading: "ب) مشاريع من أعمالي الخاصة",
-      portfolioSubheading: "روابط لنماذج وتقارير من معرض الأعمال الخاص بي.",
-      viewProject: "عرض المشروع في المعرض",
-      projects: [
-        {
-          tag: "مشروع تحليلي #1",
-          title: "[YOUR TEXT: عنوان المشروع الأول — مثال: تحليل عوامل الخطر في دراسة مقطعية]",
-          desc: "[YOUR TEXT: وصف مختصر للمنهجية الإحصائية والأدوات المستخدمة ونوع المخرجات بدون ذكر بيانات مرضى.]",
-          url: "" // Optional: paste specific project URL or leave empty to use CONFIG.portfolioUrl
-        },
-        {
-          tag: "مشروع تحليلي #2",
-          title: "[YOUR TEXT: عنوان المشروع الثاني — مثال: لوحة مؤشرات سريرية وتنظيف بيانات]",
-          desc: "[YOUR TEXT: وصف مختصر للتحدي البحثي وكيفية معالجة البيانات وتمثيل النتائج.]",
-          url: ""
-        },
-        {
-          tag: "مشروع تحليلي #3",
-          title: "[YOUR TEXT: عنوان المشروع الثالث — مثال: مراجعة منهجية أو نمذجة إحصائية]",
-          desc: "[YOUR TEXT: وصف مختصر للرسوم البيانية والجداول البحثية المُنتجة في هذا المشروع.]",
-          url: ""
-        }
-      ]
+        "تُسحب هذه الرسوم مباشرة في متصفحك من واجهات برمجة تطبيقات مفتوحة ولا تمثل مشاريع عملاء أو بيانات مرضى."
     },
     demos: {
       common: {
@@ -216,6 +195,78 @@ export const TRANSLATIONS = {
         datasetLabel: "عدد المنشورات",
         source: "المصدر: NCBI PubMed E-utilities API، بيانات عامة، لأغراض العرض التوضيحي فقط."
       }
+    },
+    trends: {
+      kicker: "مستكشف الاتجاهات",
+      title: "مستكشف الاتجاهات الصحية (Health Trends Explorer)",
+      subtitle: "تتبّع تغيّر المؤشرات الصحية الرئيسية عبر الزمن حسب المنطقة، أو ارفع ملف CSV الخاص بك للمقارنة الفورية.",
+      indicatorLabel: "المؤشر:",
+      loadCsv: "تحميل CSV",
+      resetSample: "استعادة البيانات التجريبية",
+      regionsAria: "تبديل المناطق",
+      trendTitlePrefix: "اتجاه المؤشر:",
+      hoverHint: "مرّر المؤشر أو اضغط على الرسم البياني لقراءة القيم.",
+      selectRegionPrompt: "اختر منطقة واحدة على الأقل لعرض الرسم البياني.",
+      csvTooLarge: "حجم ملف CSV يتجاوز الحد المسموح (2 ميجابايت).",
+      csvInvalid: "يجب أن يحتوي ملف CSV على الأعمدة التالية: indicator, entity, year, value",
+      loadedFromFile: "تم تحميل البيانات محلياً من ملفك:",
+      sampleSource:
+        "بيانات تجريبية: قيم تقريبية مُقرّبة بأسلوب سلاسل البنك الدولي / UN IGME لأغراض العرض التوضيحي فقط. استخدم زر «تحميل CSV» (الأعمدة: indicator, entity, year, value) لرسم ملفك الفعلي محلياً في المتصفح.",
+      table: {
+        region: "المنطقة / الكيان",
+        first: "أول قيمة",
+        latest: "أحدث قيمة",
+        change: "نسبة التغيّر"
+      },
+      sampleIndicators: {
+        "Under-5 mortality (deaths per 1,000 live births)":
+          "وفيات الأطفال دون سن الخامسة (لكل 1,000 مولود حي)",
+        "Life expectancy at birth (years)": "متوسط العمر المتوقع عند الولادة (سنوات)"
+      },
+      sampleRegions: {
+        World: "العالم",
+        "Sub-Saharan Africa": "أفريقيا جنوب الصحراء",
+        Sudan: "السودان",
+        Egypt: "مصر"
+      }
+    },
+    outbreak: {
+      kicker: "رصد وبائي",
+      title: "متتبع الأوبئة في السودان",
+      subtitle: "أرقام الكوليرا وحمى الضنك المُبلغ عنها من منظمة الصحة العالمية (WHO) ومكتب أوتشا (OCHA) ووزارة الصحة الاتحادية.",
+      caution:
+        "الأرقام واردة من مصادر متعددة بفترات عدّ مختلفة، وبعضها مُقرّب بعبارة («أكثر من»). قارن الاتجاهات العامة لا القيم الدقيقة، وراجع دائماً رابط المصدر.",
+      stats: {
+        choleraCasesAsOf: "حالات الكوليرا حتى",
+        choleraDeaths: "وفيات الكوليرا (نفس التقرير)",
+        choleraCfr: "معدل إماتة الكوليرا",
+        dengueCases: "حالات حمى الضنك التراكمية منذ 2024"
+      },
+      chartsTitle: "تطوّر الكوليرا حسب السنة",
+      chartsSubtitle:
+        "الخط المتصل: موجة يوليو 2024 (تراكمي). الخط المتقطع: موجة جديدة منذ مايو 2026، تُعد من الصفر. النقاط تمثل التقارير الفردية.",
+      wave2024Label: "موجة 2024 (تراكمي)",
+      wave2026Label: "موجة 2026 (بدءاً من مايو 2026)",
+      casesChartTitle: "الحالات التراكمية للكوليرا",
+      deathsChartTitle: "الوفيات التراكمية للكوليرا",
+      minReportsMsg: "أضف تقريرين على الأقل لرسم الاتجاه.",
+      pointHoverHint: "مرّر المؤشر أو اضغط على أي نقطة لقراءة تفاصيل التقرير.",
+      moreThanPrefix: "أكثر من",
+      tableTitle: "جميع الأرقام المُبلغ عنها",
+      table: {
+        date: "التاريخ",
+        disease: "المرض",
+        cases: "الحالات",
+        deaths: "الوفيات",
+        scope: "النطاق",
+        source: "المصدر"
+      },
+      diseases: {
+        Cholera: "الكوليرا",
+        Dengue: "حمى الضنك"
+      },
+      footerNote:
+        "المصادر: نشرة WHO Sudan Health Spotlight (أغسطس 2026)، وبيانات WHO و OCHA المنقولة عبر AFP والأناضول و Sudan Tribune و TravelHealthPro (UK) و Africanews."
     },
     why: {
       kicker: "لماذا تختارنا؟",
@@ -306,6 +357,8 @@ export const TRANSLATIONS = {
       services: "Services",
       how: "How it works",
       work: "Our work",
+      trends: "Trends Explorer",
+      outbreak: "Outbreak Tracker",
       faq: "FAQ",
       contact: "Contact"
     },
@@ -402,34 +455,11 @@ export const TRANSLATIONS = {
     },
     work: {
       kicker: "Our Work",
-      title: "Live Open-Data Demos & Portfolio Projects",
-      subtitle: "Explore live interactive charts powered by public open APIs alongside selected personal portfolio work.",
-      demosHeading: "A) Live Demos Using Public Open Data (Demonstration Only)",
+      title: "Live Open-Data Demos",
+      subtitle: "Explore live interactive charts powered by public open APIs.",
+      demosHeading: "Live Demos Using Public Open Data (Demonstration Only)",
       demosSubheading:
-        "Fetched directly in your browser from free public APIs. These are not client projects and contain zero patient-level data.",
-      portfolioHeading: "B) My Own Work",
-      portfolioSubheading: "Selected projects linking directly to my external portfolio.",
-      viewProject: "View in portfolio",
-      projects: [
-        {
-          tag: "Project #1",
-          title: "[YOUR TEXT: Project 1 Title — e.g., Cross-sectional Risk Factor Analysis]",
-          desc: "[YOUR TEXT: Brief description of the statistical approach, tools used, and deliverables without any patient data.]",
-          url: "" // Optional: paste specific project URL or leave empty to use CONFIG.portfolioUrl
-        },
-        {
-          tag: "Project #2",
-          title: "[YOUR TEXT: Project 2 Title — e.g., Clinical Data Cleaning & Visual Report]",
-          desc: "[YOUR TEXT: Brief summary of the data preparation steps and how findings were visualized.]",
-          url: ""
-        },
-        {
-          tag: "Project #3",
-          title: "[YOUR TEXT: Project 3 Title — e.g., Regression Modeling & Manuscript Tables]",
-          desc: "[YOUR TEXT: Brief overview of the modeling workflow and publication-ready tables produced.]",
-          url: ""
-        }
-      ]
+        "Fetched directly in your browser from free public APIs. These are not client projects and contain zero patient-level data."
     },
     demos: {
       common: {
@@ -477,6 +507,78 @@ export const TRANSLATIONS = {
         datasetLabel: "Publications",
         source: "Source: NCBI PubMed E-utilities API, public data, for demonstration only."
       }
+    },
+    trends: {
+      kicker: "Trends Explorer",
+      title: "Health Trends Explorer",
+      subtitle: "See how key health indicators changed over time by region, or upload your own CSV dataset locally.",
+      indicatorLabel: "Indicator:",
+      loadCsv: "Load CSV",
+      resetSample: "Reset Sample",
+      regionsAria: "Toggle regions",
+      trendTitlePrefix: "Trend:",
+      hoverHint: "Hover or tap the chart to read values.",
+      selectRegionPrompt: "Select at least one region to display the chart.",
+      csvTooLarge: "CSV file exceeds the 2 MB limit.",
+      csvInvalid: "CSV needs columns: indicator, entity, year, value",
+      loadedFromFile: "Loaded locally from your file:",
+      sampleSource:
+        "Sample data: rounded approximate values in the style of World Bank / UN IGME series, for demonstration only. Use Load CSV (columns: indicator, entity, year, value) to plot your own dataset locally in the browser.",
+      table: {
+        region: "Region",
+        first: "First",
+        latest: "Latest",
+        change: "Change"
+      },
+      sampleIndicators: {
+        "Under-5 mortality (deaths per 1,000 live births)":
+          "Under-5 mortality (deaths per 1,000 live births)",
+        "Life expectancy at birth (years)": "Life expectancy at birth (years)"
+      },
+      sampleRegions: {
+        World: "World",
+        "Sub-Saharan Africa": "Sub-Saharan Africa",
+        Sudan: "Sudan",
+        Egypt: "Egypt"
+      }
+    },
+    outbreak: {
+      kicker: "Epidemiological Surveillance",
+      title: "Sudan Outbreak Tracker",
+      subtitle: "Cholera and dengue figures reported by WHO, OCHA and the Federal Ministry of Health.",
+      caution:
+        "Figures come from different sources with different counting periods, and some are rounded (“more than”). Compare trends, not exact values, and always check the source link.",
+      stats: {
+        choleraCasesAsOf: "Cholera cases, as of",
+        choleraDeaths: "Cholera deaths, same report",
+        choleraCfr: "Cholera case fatality",
+        dengueCases: "Dengue cases, cumulative since 2024"
+      },
+      chartsTitle: "Cholera by Year",
+      chartsSubtitle:
+        "Solid line: outbreak since July 2024 (cumulative). Dashed line: new wave since May 2026, counted from zero. Dots are individual reports.",
+      wave2024Label: "2024 Wave (cumulative)",
+      wave2026Label: "2026 Wave (since May 2026)",
+      casesChartTitle: "Cumulative Cases",
+      deathsChartTitle: "Cumulative Deaths",
+      minReportsMsg: "Add at least two reports to draw a trend.",
+      pointHoverHint: "Hover or tap any dot to inspect report details.",
+      moreThanPrefix: "more than",
+      tableTitle: "All Reported Figures",
+      table: {
+        date: "Date",
+        disease: "Disease",
+        cases: "Cases",
+        deaths: "Deaths",
+        scope: "Scope",
+        source: "Source"
+      },
+      diseases: {
+        Cholera: "Cholera",
+        Dengue: "Dengue"
+      },
+      footerNote:
+        "Sources: WHO Sudan Health Spotlight (Aug 2026), WHO and OCHA statements as reported by AFP and Anadolu, Sudan Tribune, TravelHealthPro (UK), Africanews."
     },
     why: {
       kicker: "Why Choose Me",

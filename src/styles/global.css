@@ -509,7 +509,6 @@ textarea:focus-visible {
   display: grid;
   grid-template-columns: 1fr;
   gap: 24px;
-  margin-bottom: 56px;
 }
 
 .demo-card {
@@ -938,4 +937,281 @@ textarea:focus-visible {
   display: flex;
   justify-content: center;
   padding-block: 48px;
+}
+
+/* Health Trends Explorer Section */
+.trends-wrapper {
+  max-width: 920px;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.trends-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 20px 22px;
+  box-shadow: var(--shadow-sm);
+}
+
+.trends-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.trends-select-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  flex: 1 1 320px;
+}
+
+.trends-select {
+  flex: 1 1 240px;
+}
+
+.trends-file-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.trends-upload-btn {
+  cursor: pointer;
+}
+
+.trends-error {
+  margin: 12px 0 0;
+  color: #991B1B;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.trends-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.trends-chip {
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  border: 1px solid var(--border-color);
+  border-radius: 999px;
+  padding: 5px 14px;
+  background: var(--bg-light);
+  color: var(--navy);
+  font-size: 0.86rem;
+  font-weight: 600;
+  transition: opacity 0.18s ease, border-color 0.18s ease;
+}
+
+.trends-chip:hover {
+  border-color: var(--teal);
+}
+
+.trends-chip.off {
+  opacity: 0.42;
+}
+
+.trends-chip-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.trends-chart-header {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 12px;
+}
+
+.trends-chart-title {
+  margin: 0;
+  font-size: 1.08rem;
+  font-weight: 800;
+  color: var(--navy);
+}
+
+.trends-tip {
+  min-height: 22px;
+  font-size: 0.86rem;
+  color: var(--text-muted);
+}
+
+.trends-svg-box {
+  background: var(--bg-light);
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  padding: 10px;
+}
+
+.trends-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.trends-table-wrap {
+  overflow-x: auto;
+}
+
+.trends-table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 440px;
+}
+
+.trends-table th,
+.trends-table td {
+  text-align: start;
+  padding: 9px 10px;
+  border-bottom: 1px solid var(--border-color);
+  font-size: 0.92rem;
+}
+
+.trends-table th {
+  color: var(--text-muted);
+  font-weight: 700;
+}
+
+.trends-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.trends-table-region {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.trends-source-note {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+/* Sudan Outbreak Tracker Section */
+.outbreak-wrapper {
+  max-width: 960px;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.outbreak-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background: #FFFBEB;
+  border: 1px solid #FDE68A;
+  color: #78350F;
+  padding: 13px 16px;
+  border-radius: 12px;
+  font-size: 0.92rem;
+}
+
+.outbreak-note-icon {
+  flex-shrink: 0;
+  margin-top: 3px;
+  color: #B45309;
+}
+
+.outbreak-note p {
+  margin: 0;
+}
+
+.outbreak-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  gap: 14px;
+}
+
+.outbreak-stat-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 16px 18px;
+  box-shadow: var(--shadow-sm);
+}
+
+.outbreak-stat-card strong {
+  display: block;
+  font-size: 1.7rem;
+  font-weight: 800;
+  color: var(--navy);
+  line-height: 1.2;
+  margin-bottom: 4px;
+  font-variant-numeric: tabular-nums;
+}
+
+.outbreak-stat-card span {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.outbreak-section-head {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.outbreak-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 4px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.outbreak-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.outbreak-line-sample {
+  width: 24px;
+  height: 0;
+  border-top: 2.5px solid var(--teal);
+}
+
+.outbreak-line-sample.dashed {
+  border-top-style: dashed;
+}
+
+.outbreak-charts-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+@media (min-width: 780px) {
+  .outbreak-charts-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.outbreak-table .num-col {
+  text-align: end;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
 }

@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { getSafePortfolioUrl, WHO_COUNTRIES } from "../data/translations";
+import { WHO_COUNTRIES } from "../data/translations";
 import { useReveal } from "../hooks/useReveal";
 import {
   fetchClinicalTrials,
@@ -11,7 +11,6 @@ import ChartCanvas from "./ChartCanvas";
 export default function WorkSection({ lang, t }) {
   const headerReveal = useReveal();
   const demosHeadReveal = useReveal();
-  const portfolioHeadReveal = useReveal();
 
   return (
     <section id="work" className="section-alt">
@@ -37,27 +36,6 @@ export default function WorkSection({ lang, t }) {
           <WhoDemoCard lang={lang} t={t} />
           <ClinicalTrialsDemoCard lang={lang} t={t} />
           <PubmedDemoCard lang={lang} t={t} />
-        </div>
-
-        <div
-          ref={portfolioHeadReveal.ref}
-          className={`subsection-head reveal ${portfolioHeadReveal.visible ? "visible" : ""}`}
-        >
-          <h3 className="subsection-title">{t.work.portfolioHeading}</h3>
-          <p className="subsection-desc">{t.work.portfolioSubheading}</p>
-        </div>
-
-        <div className="grid-3">
-          {t.work.projects.map((project, idx) => (
-            <PortfolioCard
-              key={idx}
-              tag={project.tag}
-              title={project.title}
-              desc={project.desc}
-              url={project.url}
-              ctaLabel={t.work.viewProject}
-            />
-          ))}
         </div>
       </div>
     </section>
@@ -466,28 +444,6 @@ function PubmedDemoCard({ lang, t }) {
       </div>
 
       <p className="demo-caption">{t.demos.pubmed.source}</p>
-    </article>
-  );
-}
-
-function PortfolioCard({ tag, title, desc, url, ctaLabel }) {
-  const reveal = useReveal();
-  return (
-    <article ref={reveal.ref} className={`card project-card reveal ${reveal.visible ? "visible" : ""}`}>
-      <div>
-        <span className="project-tag">{tag}</span>
-        <h4 className="card-title">{title}</h4>
-        <p className="card-text">{desc}</p>
-      </div>
-      <a
-        className="project-link"
-        href={getSafePortfolioUrl(url)}
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <span>{ctaLabel}</span>
-        <span aria-hidden="true">↗</span>
-      </a>
     </article>
   );
 }

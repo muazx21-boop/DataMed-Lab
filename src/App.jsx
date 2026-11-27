@@ -12,6 +12,8 @@ import Footer from "./components/Footer";
 import FloatingWhatsApp from "./components/FloatingWhatsApp";
 
 const WorkSection = lazy(() => import("./components/WorkSection"));
+const HealthTrendsExplorer = lazy(() => import("./components/HealthTrendsExplorer"));
+const SudanOutbreakTracker = lazy(() => import("./components/SudanOutbreakTracker"));
 
 export default function App() {
   const [lang, setLang] = useState("ar");
@@ -45,6 +47,8 @@ export default function App() {
           }
         >
           <WorkSection lang={lang} t={t} />
+          <HealthTrendsExplorer t={t} />
+          <SudanOutbreakTracker lang={lang} t={t} />
         </Suspense>
         <WhyChooseMe t={t} />
         <Faq t={t} />

@@ -9,6 +9,8 @@ export default function Header({ t, onToggleLang }) {
     { href: "#services", label: t.nav.services },
     { href: "#how-it-works", label: t.nav.how },
     { href: "#work", label: t.nav.work },
+    { href: "#trends", label: t.nav.trends },
+    { href: "#outbreak-tracker", label: t.nav.outbreak },
     { href: "#faq", label: t.nav.faq },
     { href: "#contact", label: t.nav.contact }
   ];
